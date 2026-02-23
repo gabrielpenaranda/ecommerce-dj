@@ -1,0 +1,10 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "Ecomerce_HTMX",
+            "database": "${workspaceFolder:ecommerce_htmx_tailwind}/db.sqlite3"
+        }
+    ]
+}
